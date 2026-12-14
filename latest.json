@@ -1,0 +1,9 @@
+{
+  "versionCode": 115,
+  "versionName": "2.7.96",
+  "notes": "chore(ci): انتشار عمومی با کلید استقرار و برداشتن کلید امضا از مخزن",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=115",
+  "sha256": "dea89786042aa853ee7b5982a72c272f5f7ae0cb83197693ae1480382c60bb3f",
+  "sizeBytes": 3259243,
+  "minSupportedVersionCode": 110
+}
