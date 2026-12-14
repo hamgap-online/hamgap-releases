@@ -1,9 +1,9 @@
 {
-  "versionCode": 129,
-  "versionName": "2.7.110",
-  "notes": "feat(push): آدرس و کلید اسکریپت اعلان در PushConfig\n\nاسکریپت اعلان روی حساب کاربر Deploy شده و حالا اپ آدرس /exec و کلید مشترکش را\nدارد، پس بعد از هر پیام زنگ می‌زند و پوش FCM برای طرف مقابل می‌رود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=129",
-  "sha256": "1bf08333412a8da686613678a0a31c0a1c782fd0729927761bc24d103a438f47",
+  "versionCode": 130,
+  "versionName": "2.7.111",
+  "notes": "fix(push): دنبال کردن ریدایرکت Apps Script در درخواست اعلان\n\nApps Script جواب doPost را با ۳۰۲ به googleusercontent می‌فرستد و\nHttpURLConnection برای POST خودش ریدایرکت را دنبال نمی‌کند، پس جواب\nهیچ‌وقت خوانده نمی‌شد. حالا Location خودمان خوانده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=130",
+  "sha256": "1e490e3fd77f08585d46b40425bf8bca40efa96d6065e7cdcccedf7147e7c4fc",
   "sizeBytes": 3364706,
-  "minSupportedVersionCode": 124
+  "minSupportedVersionCode": 125
 }
