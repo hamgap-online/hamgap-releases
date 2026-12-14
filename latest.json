@@ -1,9 +1,9 @@
 {
-  "versionCode": 115,
-  "versionName": "2.7.96",
-  "notes": "chore(ci): انتشار عمومی با کلید استقرار و برداشتن کلید امضا از مخزن",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=115",
-  "sha256": "dea89786042aa853ee7b5982a72c272f5f7ae0cb83197693ae1480382c60bb3f",
-  "sizeBytes": 3259243,
-  "minSupportedVersionCode": 110
+  "versionCode": 117,
+  "versionName": "2.7.98",
+  "notes": "fix(ui): اصلاح ایمپورت‌های WindowInsets نوار تب",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=117",
+  "sha256": "99dd6e88c484400f3501c913a6dd03135031a19b9d6cab43672d720cfcbf60c7",
+  "sizeBytes": 3275627,
+  "minSupportedVersionCode": 112
 }
