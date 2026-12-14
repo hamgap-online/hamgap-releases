@@ -1,9 +1,9 @@
 {
-  "versionCode": 128,
-  "versionName": "2.7.109",
-  "notes": "feat(push): اعلان پیام‌ها با FCM، مثل واتساپ\n\nهر پیام تازه برای طرف مقابل اعلان می‌آورد، حتی وقتی اپ بسته است.\n\nسمت اپ:\n- سرویس FirebaseMessagingService پیام داده‌ای FCM را می‌گیرد و خودِ اپ اعلان را\n  می‌سازد، پس گفت‌وگویی که همان لحظه باز است اعلان نمی‌گیرد.\n- توکن هر گوشی زیر users/{uid}/devices/{token} ذخیره می‌شود (چند گوشی پشتیبانی\n  می‌شود) و با خروج از حساب پاک می‌شود.\n- اعلان هر گفت‌وگو جدا است، پیام‌های پشت‌سرهم زیر هم می‌نشینند، لمس اعلان همان\n  گفت‌وگو را باز می‌کند و پیام تکراری دوباره اعلان نمی‌شود.\n- اجازه‌ی POST_NOTIFICATIONS در اندروید ۱۳ به بالا بعد از ورود پرسیده می‌شود و\n  کلید «اعلان‌ها» در تنظیمات → حریم خصوصی اضافه شد.\n\nسمت سرور (رایگان، بدون Cloud Functions):\n- apps-script/push.gs بعد از هر پیام با توکن خود کاربر بررسی می‌کند که عضو گفت‌وگو\n  است و فرستنده‌ی آخرین پیام بوده، بعد با حساب سرویس برای گوشی‌های طرف مقابل پوش\n  می‌فرستد و توکن‌های سوخته را پاک می‌کند.\n- راه‌اندازی در docs/push-notifications.md؛ تا وقتی آدرس اسکریپت در PushConfig\n  خالی باشد هیچ پوشی نمی‌رود و اپ مثل قبل کار می‌کند.\n\nقوانین Firestore برای زیرمجموعه‌ی devices اضافه شد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=128",
-  "sha256": "7b6520e3d8b5c07eaea34dfe8e96312c89fa246257ed5d668d306da9eabb1f1d",
-  "sizeBytes": 3364710,
-  "minSupportedVersionCode": 123
+  "versionCode": 129,
+  "versionName": "2.7.110",
+  "notes": "feat(push): آدرس و کلید اسکریپت اعلان در PushConfig\n\nاسکریپت اعلان روی حساب کاربر Deploy شده و حالا اپ آدرس /exec و کلید مشترکش را\nدارد، پس بعد از هر پیام زنگ می‌زند و پوش FCM برای طرف مقابل می‌رود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=129",
+  "sha256": "1bf08333412a8da686613678a0a31c0a1c782fd0729927761bc24d103a438f47",
+  "sizeBytes": 3364706,
+  "minSupportedVersionCode": 124
 }
