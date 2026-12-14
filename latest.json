@@ -1,9 +1,9 @@
 {
-  "versionCode": 117,
-  "versionName": "2.7.98",
-  "notes": "fix(ui): اصلاح ایمپورت‌های WindowInsets نوار تب",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=117",
-  "sha256": "99dd6e88c484400f3501c913a6dd03135031a19b9d6cab43672d720cfcbf60c7",
-  "sizeBytes": 3275627,
-  "minSupportedVersionCode": 112
+  "versionCode": 119,
+  "versionName": "2.7.100",
+  "notes": "fix(ui): اسکرول افقی تا لبه‌ی گوشی و بالا آمدن دکمه‌ی افزودن مخاطب\n\n- تب کشف: حاشیه‌ی افقی از LazyColumn برداشته شد و به خود آیتم‌ها منتقل شد. بنر و\n  ردیف مینی‌اپ‌ها حالا تمام‌عرض‌اند و تا لبه‌ی واقعی گوشی اسکرول می‌شوند، نه تا یک\n  خط ثابت وسط صفحه.\n- مخاطبین: دکمه‌ی افزودن مخاطب به اندازه‌ی نوار تب شناور به‌علاوه‌ی نوار ناوبری گوشی\n  بالا آمد و دیگر زیر دکمه‌های گوشی نمی‌افتد. فاصله‌ی پایین لیست‌ها هم همین‌طور.\n- منوی کناری تب کشف: ردیف‌های آخر بالای نوار ناوبری گوشی می‌مانند.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=119",
+  "sha256": "21e030eedec1af0b98cbaf44572134215c9c740d0d9af9ca249c90c476b6bd6c",
+  "sizeBytes": 3275635,
+  "minSupportedVersionCode": 114
 }
