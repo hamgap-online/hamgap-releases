@@ -1,9 +1,9 @@
 {
-  "versionCode": 141,
-  "versionName": "2.7.122",
-  "notes": "Code.gs: جای‌نگهدار HG-××× با محافظ؛ پل بدون رمز هیچ آپلودی نمی‌گیرد\n\n- secretReady(): تا رمز واقعی گذاشته نشود جواب secret not set\n- توضیح نام پوشه: اختیاری، خودکار ساخته می‌شود، نام اشتباه خطا نمی‌دهد\n- اپ پیام‌رسان پیام فارسی «رمز پل در اسکریپت تنظیم نشده است» را نشان می‌دهد",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=141",
-  "sha256": "de13a9c358a1ea62ba71d2d82bf6cd1055f92dec16ff11761058bd40fe68f28e",
-  "sizeBytes": 3275579,
-  "minSupportedVersionCode": 136
+  "versionCode": 142,
+  "versionName": "2.7.123",
+  "notes": "Revert \"Code.gs: جای‌نگهدار HG-××× با محافظ؛ پل بدون رمز هیچ آپلودی نمی‌گیرد\"\n\nThis reverts commit 19d7d809d2c02a68eb0dc4833ecd1d42806b2f5e.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=142",
+  "sha256": "63d6c658e5ccff65a955503403f1cdc1ffc0fe3c5be84b87f7958d58d60c2551",
+  "sizeBytes": 3275575,
+  "minSupportedVersionCode": 137
 }
