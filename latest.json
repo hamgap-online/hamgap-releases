@@ -1,9 +1,9 @@
 {
-  "versionCode": 143,
-  "versionName": "2.7.124",
+  "versionCode": 144,
+  "versionName": "2.7.125",
   "notes": "Update Code.gs",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=143",
-  "sha256": "08ecc447bb6c5bf57e50d4de2452c609347ba420cdad49ce908e3922d8ec0cfc",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=144",
+  "sha256": "5d43abdd5ffcb1cfe9da136a867eca701308c7aadf563ad595e46aa0e8067c63",
   "sizeBytes": 3275579,
-  "minSupportedVersionCode": 138
+  "minSupportedVersionCode": 139
 }
