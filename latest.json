@@ -1,9 +1,9 @@
 {
-  "versionCode": 148,
-  "versionName": "2.7.129",
-  "notes": "پیام‌های صوتی حالا یک‌بار دانلود می‌شوند و بدون اینترنت هم پخش می‌شوند.\nتب کشف تا وقتی محتوایی اضافه نشده خالی می‌ماند؛ محتوای نمایشی حذف شد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=148",
-  "sha256": "b574f9cfdc18afa8491570f9cd0bc94afa52b313f4fc1d5e8a83f55e484d48f6",
-  "sizeBytes": 3291959,
-  "minSupportedVersionCode": 143
+  "versionCode": 150,
+  "versionName": "2.7.131",
+  "notes": "تماس صوتی اضافه شد: روی آیکن گوشی در گفت‌وگو یا پروفایل مخاطب بزن.\nزنگ ورودی روی هر صفحه‌ای که باشی نشان داده می‌شود، با دکمه‌ی پاسخ و رد کردن.\nدر تماس می‌توانی صدا را قطع کنی یا روی بلندگو بگذاری.\nتماس تصویری هنوز نیامده و بعداً اضافه می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=150",
+  "sha256": "1b85638b461986560c5a87240b707d6b51244980b255e09c6a0f3ce2716865f7",
+  "sizeBytes": 3309651,
+  "minSupportedVersionCode": 145
 }
