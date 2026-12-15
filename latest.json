@@ -1,9 +1,9 @@
 {
-  "versionCode": 144,
-  "versionName": "2.7.125",
-  "notes": "Update Code.gs",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=144",
-  "sha256": "5d43abdd5ffcb1cfe9da136a867eca701308c7aadf563ad595e46aa0e8067c63",
+  "versionCode": 145,
+  "versionName": "2.7.126",
+  "notes": "ویس به‌شکل کارت تلگرامی: پخش داخل اپ، موج صدا و مدت\n\n- نوع پیام تازه voice با durationMs و waveform (۴۰ ستون از خود فایل ضبط‌شده)\n- کارت: دکمه‌ی گرد پخش/توقف، موج قابل لمس برای جلو و عقب، زمان، ساعت و تیک\n- پخش با MediaPlayer از همان لینک Drive؛ شروع ویس تازه، قبلی را متوقف می‌کند\n- ویس‌های قدیمی (فایل voice-*.m4a) هم به همین کارت تبدیل می‌شوند\n- خروج از چت پخش را قطع می‌کند و خطای پخش در اسنک‌بار می‌آید\n- هیچ تغییری در ساختار داده‌های قبلی یا ظاهر بقیه‌ی پیام‌ها نیست",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=145",
+  "sha256": "0ec41648cdeb37e452e8fa353766f6d177fb06a37ad0e86505f7576689218eee",
   "sizeBytes": 3275579,
-  "minSupportedVersionCode": 139
+  "minSupportedVersionCode": 140
 }
