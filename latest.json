@@ -1,9 +1,9 @@
 {
-  "versionCode": 133,
-  "versionName": "2.7.114",
-  "notes": "feat(push): پیام عمومی مدیر و اعلان صفحه‌ی اطلاعیه‌ها\n\n- سند `broadcasts` در Firestore: خواندن برای هر کاربر، نوشتن فقط برای مدیر\n- کانال اعلان جداگانه‌ی «اطلاعیه‌ها» در NotificationCenter و مسیر باز کردن\n  صفحه‌ی اطلاعیه‌ها از روی اعلان (PushRouter + MainActivity)\n- صفحه‌ی «اطلاعیه‌ها» با فهرست زنده و دکمه‌ی لینک، و ردیفش در تنظیمات\n- اسکریپت اعلان: action=broadcast برای ارسال فوری به همه‌ی گوشی‌ها،\n  همه‌ی توکن‌ها با runQuery، و مهر sentAt/sentCount روی سند\n- پولر یک‌دقیقه‌ای pollAll: پیام‌هایی که پوش فوری‌شان از دست رفته را\n  می‌فرستد و اطلاعیه‌ی نیمه‌کاره را تمام می‌کند؛ installTriggers برای نصب\n- مهر تکرارپذیری پیام بعد از بررسی‌ها زده می‌شود تا پیام ردشده از پولر هم\n  پنهان نماند",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=133",
-  "sha256": "2738bb3364006539fef1a5b8893931671fe3cfd7a227157eda26f798de885031",
-  "sizeBytes": 3382170,
-  "minSupportedVersionCode": 128
+  "versionCode": 134,
+  "versionName": "2.7.115",
+  "notes": "refactor: برداشتن کامل مسیر اعلان پوش (FCM)\n\nراه اعلان پوش فعلاً از پروژه برداشته شد تا بعداً با روش دیگری گذاشته شود.\n\n- حذف بسته‌ی push: PushConfig، PushTokens، PushTrigger، PushRouter،\n  NotificationCenter و HamgapMessagingService\n- حذف وابستگی firebase-messaging و سرویس/متادیتای FCM از AndroidManifest\n- حذف اجازه‌ی POST_NOTIFICATIONS و پرسیدنش بعد از ورود\n- حذف زنگ اعلان بعد از ارسال پیام و ثبت/حذف توکن گوشی\n- حذف کلید اعلان از تنظیمات و رشته‌های مربوط به اعلان\n- حذف apps-script/push.gs و docs/push-notifications.md\n- قاعده‌ی users/{uid}/devices از firestore.rules برداشته شد\n- صفحه‌ی «اطلاعیه‌ها» ماند و بدون پوش، زنده از broadcasts خوانده می‌شود",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=134",
+  "sha256": "4d2865593219c98631f4b1fa1d956ddd502cd392bd35794dfd1aa1e73c5cb81f",
+  "sizeBytes": 3276043,
+  "minSupportedVersionCode": 129
 }
