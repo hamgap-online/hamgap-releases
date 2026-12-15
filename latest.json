@@ -1,9 +1,9 @@
 {
-  "versionCode": 138,
-  "versionName": "2.7.119",
-  "notes": "fix(files): پل تازه آپلود درایو و هم‌ترازی سقف حجم با اسکریپت\n\n- آدرس /exec تازه‌ی Apps Script جای آدرس قبلی نشست\n- سقف فایل به ۶ مگابایت رسید تا با محدودیت ۸ مگابایتی base64 در اسکریپت هم‌خوان شود\n- پیام خطای unauthorized و file too large حالا فارسی و روشن است\n- Code.gs مخزن با نسخه‌ی مستقر یکی شد",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=138",
-  "sha256": "ae8c23246c113431de855dbfa6ae13a388854cc4316146fcdbb40e6320c8edae",
+  "versionCode": 139,
+  "versionName": "2.7.120",
+  "notes": "چند حساب Google Drive با یک حساب فعال\n\n- storage_config/active: تنها حسابی که آپلودهای تازه به آن می‌روند\n- DriveUploader آدرس و رمز را از همان سند می‌خواند (کش یک‌دقیقه‌ای) و در صورت\n  «unauthorized» یک‌بار مقدار تازه را می‌خواند و آپلود را تکرار می‌کند\n- پل Apps Script: action=ping برای تست اتصال و نام پوشه‌ی دلخواه هر حساب\n- قوانین Firestore: storage_accounts فقط مدیر، storage_config خواندن برای\n  کاربر واردشده و نوشتن فقط مدیر\n- تغییر حساب فعال بیلد یا انتشار تازه لازم ندارد؛ فایل‌های قبلی جابه‌جا نمی‌شوند",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=139",
+  "sha256": "fa9b287e85701c322816f8ecbd3b9f50d68bd74a7ddb7cd95c2cb5c8652e1fb3",
   "sizeBytes": 3275579,
-  "minSupportedVersionCode": 133
+  "minSupportedVersionCode": 134
 }
