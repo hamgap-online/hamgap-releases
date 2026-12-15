@@ -1,9 +1,9 @@
 {
-  "versionCode": 135,
-  "versionName": "2.7.116",
-  "notes": "feat(notify): اعلان‌ها با OneSignal\n\n- SDK OneSignal 5.11.1 و کلاس Application برای راه‌اندازی\n- ورود/خروج کاربر با uid فایربیس (external_id) و اجازه‌ی اعلان اندروید ۱۳+\n- اعلان گفت‌وگوی باز نمایش داده نمی‌شود و کلیک روی اعلان همان گفت‌وگو یا\n  صفحه‌ی اطلاعیه‌ها را باز می‌کند\n- زنگ پل Apps Script بعد از هر پیام (کلید OneSignal در اپ نیست)\n- apps-script/notify.gs: ارسال با OneSignal، گروه اعلان هر گفت‌وگو،\n  احترام به mutedBy و اطلاعیه‌ی مدیر برای همه\n- بی‌صدا کردن گفت‌وگو حالا روی سند گفت‌وگو نوشته می‌شود و واقعاً اعلان را می‌بندد\n- کلید «اعلان‌ها» در تنظیمات برگشت و به opt-in/opt-out وصل شد",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=135",
-  "sha256": "9602487d27daec74dee5b2faca0cbbd43dfe46059bcf04b020c4a53cebcb5954",
-  "sizeBytes": 4186743,
-  "minSupportedVersionCode": 130
+  "versionCode": 136,
+  "versionName": "2.7.117",
+  "notes": "refactor: برداشتن کامل اعلان پوش از اپ پیام‌رسان\n\n- SDK و کد OneSignal، کلاس HamgapApp و پل notify.gs برداشته شدند\n- زنگ پل بعد از هر پیام و بی‌صدا کردن گفت‌وگو (mutedBy) حذف شد\n- کلید «اعلان‌ها» در تنظیمات و دکمه‌ی بی‌صدا کردن در پروفایل برداشته شدند\n- صفحه‌ی «اطلاعیه‌ها» و خواندن broadcasts سر جایش ماند",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=136",
+  "sha256": "59e22ecf1a7fe692fad8fbaaf425e5291e87fd2c6cb87ea2e5afa1dcb9d85907",
+  "sizeBytes": 3275687,
+  "minSupportedVersionCode": 131
 }
