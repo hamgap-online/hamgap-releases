@@ -1,9 +1,9 @@
 {
-  "versionCode": 139,
-  "versionName": "2.7.120",
-  "notes": "چند حساب Google Drive با یک حساب فعال\n\n- storage_config/active: تنها حسابی که آپلودهای تازه به آن می‌روند\n- DriveUploader آدرس و رمز را از همان سند می‌خواند (کش یک‌دقیقه‌ای) و در صورت\n  «unauthorized» یک‌بار مقدار تازه را می‌خواند و آپلود را تکرار می‌کند\n- پل Apps Script: action=ping برای تست اتصال و نام پوشه‌ی دلخواه هر حساب\n- قوانین Firestore: storage_accounts فقط مدیر، storage_config خواندن برای\n  کاربر واردشده و نوشتن فقط مدیر\n- تغییر حساب فعال بیلد یا انتشار تازه لازم ندارد؛ فایل‌های قبلی جابه‌جا نمی‌شوند",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=139",
-  "sha256": "fa9b287e85701c322816f8ecbd3b9f50d68bd74a7ddb7cd95c2cb5c8652e1fb3",
+  "versionCode": 140,
+  "versionName": "2.7.121",
+  "notes": "Update Code.gs",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=140",
+  "sha256": "37e289fd82484b90a789bd1abc6b97220c199a281a92d0abdd902ca5be898aa6",
   "sizeBytes": 3275579,
-  "minSupportedVersionCode": 134
+  "minSupportedVersionCode": 135
 }
