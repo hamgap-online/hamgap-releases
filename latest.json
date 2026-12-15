@@ -1,9 +1,9 @@
 {
-  "versionCode": 130,
-  "versionName": "2.7.111",
-  "notes": "fix(push): دنبال کردن ریدایرکت Apps Script در درخواست اعلان\n\nApps Script جواب doPost را با ۳۰۲ به googleusercontent می‌فرستد و\nHttpURLConnection برای POST خودش ریدایرکت را دنبال نمی‌کند، پس جواب\nهیچ‌وقت خوانده نمی‌شد. حالا Location خودمان خوانده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=130",
-  "sha256": "1e490e3fd77f08585d46b40425bf8bca40efa96d6065e7cdcccedf7147e7c4fc",
-  "sizeBytes": 3364706,
-  "minSupportedVersionCode": 125
+  "versionCode": 133,
+  "versionName": "2.7.114",
+  "notes": "feat(push): پیام عمومی مدیر و اعلان صفحه‌ی اطلاعیه‌ها\n\n- سند `broadcasts` در Firestore: خواندن برای هر کاربر، نوشتن فقط برای مدیر\n- کانال اعلان جداگانه‌ی «اطلاعیه‌ها» در NotificationCenter و مسیر باز کردن\n  صفحه‌ی اطلاعیه‌ها از روی اعلان (PushRouter + MainActivity)\n- صفحه‌ی «اطلاعیه‌ها» با فهرست زنده و دکمه‌ی لینک، و ردیفش در تنظیمات\n- اسکریپت اعلان: action=broadcast برای ارسال فوری به همه‌ی گوشی‌ها،\n  همه‌ی توکن‌ها با runQuery، و مهر sentAt/sentCount روی سند\n- پولر یک‌دقیقه‌ای pollAll: پیام‌هایی که پوش فوری‌شان از دست رفته را\n  می‌فرستد و اطلاعیه‌ی نیمه‌کاره را تمام می‌کند؛ installTriggers برای نصب\n- مهر تکرارپذیری پیام بعد از بررسی‌ها زده می‌شود تا پیام ردشده از پولر هم\n  پنهان نماند",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=133",
+  "sha256": "2738bb3364006539fef1a5b8893931671fe3cfd7a227157eda26f798de885031",
+  "sizeBytes": 3382170,
+  "minSupportedVersionCode": 128
 }
