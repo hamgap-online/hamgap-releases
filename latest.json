@@ -1,9 +1,9 @@
 {
-  "versionCode": 134,
-  "versionName": "2.7.115",
-  "notes": "refactor: برداشتن کامل مسیر اعلان پوش (FCM)\n\nراه اعلان پوش فعلاً از پروژه برداشته شد تا بعداً با روش دیگری گذاشته شود.\n\n- حذف بسته‌ی push: PushConfig، PushTokens، PushTrigger، PushRouter،\n  NotificationCenter و HamgapMessagingService\n- حذف وابستگی firebase-messaging و سرویس/متادیتای FCM از AndroidManifest\n- حذف اجازه‌ی POST_NOTIFICATIONS و پرسیدنش بعد از ورود\n- حذف زنگ اعلان بعد از ارسال پیام و ثبت/حذف توکن گوشی\n- حذف کلید اعلان از تنظیمات و رشته‌های مربوط به اعلان\n- حذف apps-script/push.gs و docs/push-notifications.md\n- قاعده‌ی users/{uid}/devices از firestore.rules برداشته شد\n- صفحه‌ی «اطلاعیه‌ها» ماند و بدون پوش، زنده از broadcasts خوانده می‌شود",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=134",
-  "sha256": "4d2865593219c98631f4b1fa1d956ddd502cd392bd35794dfd1aa1e73c5cb81f",
-  "sizeBytes": 3276043,
-  "minSupportedVersionCode": 129
+  "versionCode": 135,
+  "versionName": "2.7.116",
+  "notes": "feat(notify): اعلان‌ها با OneSignal\n\n- SDK OneSignal 5.11.1 و کلاس Application برای راه‌اندازی\n- ورود/خروج کاربر با uid فایربیس (external_id) و اجازه‌ی اعلان اندروید ۱۳+\n- اعلان گفت‌وگوی باز نمایش داده نمی‌شود و کلیک روی اعلان همان گفت‌وگو یا\n  صفحه‌ی اطلاعیه‌ها را باز می‌کند\n- زنگ پل Apps Script بعد از هر پیام (کلید OneSignal در اپ نیست)\n- apps-script/notify.gs: ارسال با OneSignal، گروه اعلان هر گفت‌وگو،\n  احترام به mutedBy و اطلاعیه‌ی مدیر برای همه\n- بی‌صدا کردن گفت‌وگو حالا روی سند گفت‌وگو نوشته می‌شود و واقعاً اعلان را می‌بندد\n- کلید «اعلان‌ها» در تنظیمات برگشت و به opt-in/opt-out وصل شد",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=135",
+  "sha256": "9602487d27daec74dee5b2faca0cbbd43dfe46059bcf04b020c4a53cebcb5954",
+  "sizeBytes": 4186743,
+  "minSupportedVersionCode": 130
 }
