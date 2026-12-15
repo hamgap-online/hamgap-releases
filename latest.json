@@ -1,9 +1,9 @@
 {
-  "versionCode": 142,
-  "versionName": "2.7.123",
-  "notes": "Revert \"Code.gs: جای‌نگهدار HG-××× با محافظ؛ پل بدون رمز هیچ آپلودی نمی‌گیرد\"\n\nThis reverts commit 19d7d809d2c02a68eb0dc4833ecd1d42806b2f5e.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=142",
-  "sha256": "63d6c658e5ccff65a955503403f1cdc1ffc0fe3c5be84b87f7958d58d60c2551",
-  "sizeBytes": 3275575,
-  "minSupportedVersionCode": 137
+  "versionCode": 143,
+  "versionName": "2.7.124",
+  "notes": "Update Code.gs",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=143",
+  "sha256": "08ecc447bb6c5bf57e50d4de2452c609347ba420cdad49ce908e3922d8ec0cfc",
+  "sizeBytes": 3275579,
+  "minSupportedVersionCode": 138
 }
