@@ -1,9 +1,9 @@
 {
-  "versionCode": 173,
-  "versionName": "2.7.154",
-  "notes": "حالا روی نام گروه یا کانال که بزنی، صفحه‌ی اطلاعاتش باز می‌شود: اعضا، مالک و مدیرها، و دکمه‌ی ترک کردن.\nسازنده و مدیرها می‌توانند نام و توضیح را ویرایش کنند و عضو اضافه کنند؛ سازنده مدیر هم تعیین می‌کند، عضو را بیرون می‌کند و گروه را حذف می‌کند.\nحساب‌های مسدودشده یک صفحه‌ی «حساب مسدود» می‌بینند تا وقتی مدیر بازشان کند.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=173",
-  "sha256": "c691f98ea7b4e7f24da9061c879f11c569c659b2218e1c34e9f8780886a411c1",
-  "sizeBytes": 3433607,
-  "minSupportedVersionCode": 168
+  "versionCode": 175,
+  "versionName": "2.7.156",
+  "notes": "هر گروه و کانال یک لینک عمومی دارد؛ با فرستادنش دوستت با یک ضربه عضو می‌شود.\nبا کلیک روی لینک، اپ باز می‌شود و همان کانال یا گروه را نشان می‌دهد.\nمدیر گروه و کانال می‌تواند برای آن عکس بگذارد؛ عکس در فهرست گفت‌وگوها هم دیده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=175",
+  "sha256": "3b4605380ba5c330a2cb8dab51fa61b8c5ae7b5e1302a8ef39306ec601c14279",
+  "sizeBytes": 3450451,
+  "minSupportedVersionCode": 170
 }
