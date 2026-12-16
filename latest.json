@@ -1,9 +1,9 @@
 {
-  "versionCode": 177,
-  "versionName": "2.7.158",
-  "notes": "لینک گروه و کانال حالا مال خود هم‌گپ است: hamgap.online/نام. دیگر t.me نیست.\nتیک آبی گروه و کانال در فهرست گفت‌وگوها هم نشان داده می‌شود.\nبا کلیک روی لینک هم‌گپ، اپ باز می‌شود و همان گروه یا کانال را نشان می‌دهد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=177",
-  "sha256": "41d9ec45f4c5ba7a3404915571863734d57ed4e1843ff7e72835ce55b7c720e2",
+  "versionCode": 178,
+  "versionName": "2.7.159",
+  "notes": "لینک گروه و کانال کوتاه شد: h.me/نام، مثل تلگرام و واتساپ.\nبا کلیک روی لینک، هم‌گپ باز می‌شود و همان گروه یا کانال را نشان می‌دهد.\nتیک آبی گروه و کانال در فهرست گفت‌وگوها هم دیده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=178",
+  "sha256": "003095a1b8ca9ef9e224d34237105d8e0ac602e95a8d47f7fc9c450134e8de13",
   "sizeBytes": 3450539,
-  "minSupportedVersionCode": 172
+  "minSupportedVersionCode": 173
 }
