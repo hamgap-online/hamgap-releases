@@ -1,9 +1,9 @@
 {
-  "versionCode": 158,
-  "versionName": "2.7.139",
-  "notes": "لودر ارسال حالا دایره‌ای روی خود عکس، فایل و ویس است و درصد ارسال را نشان می‌دهد.\nاگر ارسال نشد همان دایره سرخ می‌شود و با یک ضربه دوباره تلاش می‌کند.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=158",
-  "sha256": "f0bdefdb2efd3dca8c1cdf8a33d7936fdfe435eb38482510681c4551bf80d058",
-  "sizeBytes": 3309651,
-  "minSupportedVersionCode": 153
+  "versionCode": 161,
+  "versionName": "2.7.142",
+  "notes": "آیکن سنجاق حالا دو گزینه دارد: گالری (عکس و ویدیو با هم) و فایل.\nویدیو داخل خود اپ پخش می‌شود.\nفایل‌های زیپ و هر فرمت دیگر داخل اپ دانلود می‌شوند و در گوشی ذخیره می‌مانند.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=161",
+  "sha256": "5c133f40d475bcaeadc8af936f1fa98c71d9270ab5289d3dc652af89fe2f2ed4",
+  "sizeBytes": 3327091,
+  "minSupportedVersionCode": 156
 }
