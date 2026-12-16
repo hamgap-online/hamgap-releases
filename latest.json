@@ -1,9 +1,9 @@
 {
-  "versionCode": 152,
-  "versionName": "2.7.133",
-  "notes": "تماس‌ها حالا مثل واتساپ داخل خود گفت‌وگو ثبت می‌شوند.\nهر تماس با مدت‌ش ثبت می‌شود و تماس بی‌پاسخ ردیف خودش را دارد.\nروی ردیف تماس بی‌پاسخ بزن تا دوباره زنگ بزند.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=152",
-  "sha256": "52b124f3d028476c13258060322868e036e1920c26564b5c04a897b1eb3bd6d1",
-  "sizeBytes": 3309651,
-  "minSupportedVersionCode": 147
+  "versionCode": 154,
+  "versionName": "2.7.135",
+  "notes": "کارت تماس حالا مثل واتساپ است: هم‌اندازه‌ی کارت ویس، با جهت تماس و مدت آن.\nتماس بی‌پاسخ با آیکن سرخ و «برای تماس دوباره بزن» نشان داده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=154",
+  "sha256": "0a4b6217cc9fb80e19d5b7eafc115e5e0676e0b72b5c5933e7ebbd51bbcb2f38",
+  "sizeBytes": 3309647,
+  "minSupportedVersionCode": 149
 }
