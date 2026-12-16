@@ -1,9 +1,9 @@
 {
-  "versionCode": 161,
-  "versionName": "2.7.142",
-  "notes": "آیکن سنجاق حالا دو گزینه دارد: گالری (عکس و ویدیو با هم) و فایل.\nویدیو داخل خود اپ پخش می‌شود.\nفایل‌های زیپ و هر فرمت دیگر داخل اپ دانلود می‌شوند و در گوشی ذخیره می‌مانند.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=161",
-  "sha256": "5c133f40d475bcaeadc8af936f1fa98c71d9270ab5289d3dc652af89fe2f2ed4",
+  "versionCode": 163,
+  "versionName": "2.7.144",
+  "notes": "ورود با شماره پایدارتر شد و اگر سرویس کد عوض شود، بدون آپدیت اپ همان لحظه اعمال می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=163",
+  "sha256": "1c22ce82dba564350ebc27cc38ecc824d3184963ef8d05a5af52aa8fe32e49ff",
   "sizeBytes": 3327091,
-  "minSupportedVersionCode": 156
+  "minSupportedVersionCode": 158
 }
