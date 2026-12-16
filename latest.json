@@ -1,9 +1,9 @@
 {
-  "versionCode": 167,
-  "versionName": "2.7.148",
+  "versionCode": 168,
+  "versionName": "2.7.149",
   "notes": "اگر پیامی نرفت، دیگر با خروج از چت یا بستن اپ از بین نمی‌رود؛ می‌ماند و با برگشتن اینترنت خودش می‌رود.\nدکمه‌ی «تلاش مجدد» هم همان‌جا روی کارت است.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=167",
-  "sha256": "8bd743058d4f6a092969ed0c393359163aa621f60904fc6c310c6068f012fa68",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=168",
+  "sha256": "bec6aeb14bae5658f1095a86b23f84f49815faf070794ea46da15b9632eb69e5",
   "sizeBytes": 3343475,
-  "minSupportedVersionCode": 162
+  "minSupportedVersionCode": 163
 }
