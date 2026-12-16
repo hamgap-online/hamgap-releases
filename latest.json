@@ -1,9 +1,9 @@
 {
-  "versionCode": 175,
-  "versionName": "2.7.156",
+  "versionCode": 176,
+  "versionName": "2.7.157",
   "notes": "هر گروه و کانال یک لینک عمومی دارد؛ با فرستادنش دوستت با یک ضربه عضو می‌شود.\nبا کلیک روی لینک، اپ باز می‌شود و همان کانال یا گروه را نشان می‌دهد.\nمدیر گروه و کانال می‌تواند برای آن عکس بگذارد؛ عکس در فهرست گفت‌وگوها هم دیده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=175",
-  "sha256": "3b4605380ba5c330a2cb8dab51fa61b8c5ae7b5e1302a8ef39306ec601c14279",
-  "sizeBytes": 3450451,
-  "minSupportedVersionCode": 170
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=176",
+  "sha256": "d7148b0021719b578f2dcc2b60392502c65857cb036b7488afa4b4d4fcc1b5c4",
+  "sizeBytes": 3434143,
+  "minSupportedVersionCode": 171
 }
