@@ -1,9 +1,9 @@
 {
-  "versionCode": 154,
-  "versionName": "2.7.135",
-  "notes": "کارت تماس حالا مثل واتساپ است: هم‌اندازه‌ی کارت ویس، با جهت تماس و مدت آن.\nتماس بی‌پاسخ با آیکن سرخ و «برای تماس دوباره بزن» نشان داده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=154",
-  "sha256": "0a4b6217cc9fb80e19d5b7eafc115e5e0676e0b72b5c5933e7ebbd51bbcb2f38",
-  "sizeBytes": 3309647,
-  "minSupportedVersionCode": 149
+  "versionCode": 156,
+  "versionName": "2.7.137",
+  "notes": "کارت‌های «برای شما» در تب کشف مثل عکس شد: لوگو سمت چپ و دسته‌بندی زیر عنوان.\nحالا عکس و فایل همان لحظه در چت می‌نشیند و بعد آپلود می‌شود؛ لازم نیست منتظر بمانی.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=156",
+  "sha256": "163ad7b5e217a7f4bf4f10e56405be0ad01d64dce4299e319484863e5ab91781",
+  "sizeBytes": 3309651,
+  "minSupportedVersionCode": 151
 }
