@@ -1,9 +1,9 @@
 {
-  "versionCode": 171,
-  "versionName": "2.7.152",
-  "notes": "با نگه‌داشتن انگشت روی هر پیام، منوی گزینه‌ها باز می‌شود: کپی، ذخیره در گوشی، اشتراک‌گذاری و حذف.\nپیام خودت را می‌توانی برای هر دو طرف حذف کنی؛ پیام طرف مقابل فقط از گوشی خودت پاک می‌شود.\nعکس و ویدیو و ویس و فایل هم همین منو را دارند؛ اشتراک‌گذاری خود فایل را می‌فرستد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=171",
-  "sha256": "f17814560aa41609678768e5fd4cc45fedbfbb646c5a80d461dea8fd813d28bb",
-  "sizeBytes": 3380135,
-  "minSupportedVersionCode": 166
+  "versionCode": 172,
+  "versionName": "2.7.153",
+  "notes": "در تب گفت‌وگوها یک دکمه‌ی «پیام جدید» اضافه شد؛ بالایش گروه و کانال می‌سازی و پایینش مخاطب‌ها را می‌بینی.\nگروه و کانال واقعاً ساخته می‌شوند: اسم و توضیح می‌گذاری، اعضا را انتخاب می‌کنی و گفت‌وگو باز می‌شود.\nپیام گروهی برای همه‌ی اعضا می‌رود و نام فرستنده بالای هر پیام دیده می‌شود.\nدر کانال فقط سازنده و مدیرها می‌نویسند؛ بقیه می‌خوانند.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=172",
+  "sha256": "64dd304eddd3d90f69aa4d93f227f7801dd62acc70392adfd923a23eb2945407",
+  "sizeBytes": 3398255,
+  "minSupportedVersionCode": 167
 }
