@@ -1,9 +1,9 @@
 {
-  "versionCode": 170,
-  "versionName": "2.7.151",
-  "notes": "صفحه‌ی سینما حالا چهار تب دارد: خانه، کوتاه، دسته‌بندی و فیلم‌های من.\nظاهر سینما مثل تب کشف شد: نوار بالا با جست‌وجو و منو، و همان نوار تب پایین.\nفیلمی که باز کنی در «فیلم‌های من» می‌ماند تا بعد ادامه‌اش را ببینی.\nفیلم‌های پنل مدیریت حالا واقعاً در سینما دیده می‌شوند.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=170",
-  "sha256": "bf470c1cef025a450a6a7d978a1d786159222ab29176a7358d4b69f9d9535a06",
-  "sizeBytes": 3362771,
-  "minSupportedVersionCode": 165
+  "versionCode": 171,
+  "versionName": "2.7.152",
+  "notes": "با نگه‌داشتن انگشت روی هر پیام، منوی گزینه‌ها باز می‌شود: کپی، ذخیره در گوشی، اشتراک‌گذاری و حذف.\nپیام خودت را می‌توانی برای هر دو طرف حذف کنی؛ پیام طرف مقابل فقط از گوشی خودت پاک می‌شود.\nعکس و ویدیو و ویس و فایل هم همین منو را دارند؛ اشتراک‌گذاری خود فایل را می‌فرستد.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=171",
+  "sha256": "f17814560aa41609678768e5fd4cc45fedbfbb646c5a80d461dea8fd813d28bb",
+  "sizeBytes": 3380135,
+  "minSupportedVersionCode": 166
 }
