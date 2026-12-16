@@ -1,9 +1,9 @@
 {
-  "versionCode": 164,
-  "versionName": "2.7.145",
-  "notes": "اگر سرویس کد یک‌بارمصرف کلید تازه بگیرد، از همان لحظه اعمال می‌شود و ورود با شماره نمی‌خوابد.\nورود با شماره دیگر به‌خاطر تنظیم اشتباه سرویس کد از کار نمی‌افتد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=164",
-  "sha256": "26464a6e2811fe3ced562cad387a506c191d44f8d55118b73352de1ea5f3fed3",
+  "versionCode": 166,
+  "versionName": "2.7.147",
+  "notes": "اگر موقع فرستادن عکس یا فایل اینترنت نبود، اپ خودش دوباره تلاش می‌کند.\nاگر باز هم نرفت، دکمه‌ی «تلاش مجدد» می‌آید و فایل از بین نمی‌رود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=166",
+  "sha256": "b600055618dfb3c62d44e279214268d95877cbb63eb158f17c931f5a384c80dc",
   "sizeBytes": 3327091,
-  "minSupportedVersionCode": 159
+  "minSupportedVersionCode": 161
 }
