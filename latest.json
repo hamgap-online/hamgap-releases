@@ -1,9 +1,9 @@
 {
-  "versionCode": 169,
-  "versionName": "2.7.150",
-  "notes": "اگر پیامی نرفت، دیگر با خروج از چت یا بستن اپ از بین نمی‌رود؛ می‌ماند و با برگشتن اینترنت خودش می‌رود.\nدکمه‌ی «تلاش مجدد» هم همان‌جا روی کارت است.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=169",
-  "sha256": "3599fa328d140907d8de972f0f09e400b8662ea98fb7f22aa68e70aaad926a15",
-  "sizeBytes": 3343475,
-  "minSupportedVersionCode": 164
+  "versionCode": 170,
+  "versionName": "2.7.151",
+  "notes": "صفحه‌ی سینما حالا چهار تب دارد: خانه، کوتاه، دسته‌بندی و فیلم‌های من.\nظاهر سینما مثل تب کشف شد: نوار بالا با جست‌وجو و منو، و همان نوار تب پایین.\nفیلمی که باز کنی در «فیلم‌های من» می‌ماند تا بعد ادامه‌اش را ببینی.\nفیلم‌های پنل مدیریت حالا واقعاً در سینما دیده می‌شوند.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=170",
+  "sha256": "bf470c1cef025a450a6a7d978a1d786159222ab29176a7358d4b69f9d9535a06",
+  "sizeBytes": 3362771,
+  "minSupportedVersionCode": 165
 }
