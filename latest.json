@@ -1,9 +1,9 @@
 {
-  "versionCode": 166,
-  "versionName": "2.7.147",
-  "notes": "اگر موقع فرستادن عکس یا فایل اینترنت نبود، اپ خودش دوباره تلاش می‌کند.\nاگر باز هم نرفت، دکمه‌ی «تلاش مجدد» می‌آید و فایل از بین نمی‌رود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=166",
-  "sha256": "b600055618dfb3c62d44e279214268d95877cbb63eb158f17c931f5a384c80dc",
-  "sizeBytes": 3327091,
-  "minSupportedVersionCode": 161
+  "versionCode": 167,
+  "versionName": "2.7.148",
+  "notes": "اگر پیامی نرفت، دیگر با خروج از چت یا بستن اپ از بین نمی‌رود؛ می‌ماند و با برگشتن اینترنت خودش می‌رود.\nدکمه‌ی «تلاش مجدد» هم همان‌جا روی کارت است.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=167",
+  "sha256": "8bd743058d4f6a092969ed0c393359163aa621f60904fc6c310c6068f012fa68",
+  "sizeBytes": 3343475,
+  "minSupportedVersionCode": 162
 }
