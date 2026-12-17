@@ -1,9 +1,9 @@
 {
-  "versionCode": 196,
-  "versionName": "2.7.177",
+  "versionCode": 197,
+  "versionName": "2.7.178",
   "notes": "لوگوی صفحه‌ی ورود با شماره‌ی موبایل، بدون زمینه و روی پس‌زمینه‌ی خود صفحه نمایش داده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=196",
-  "sha256": "7e9b01ac8cdff9c1ffaf68a490e78a1c73aec8e12d93f7c4a738b49ffcf13aa6",
-  "sizeBytes": 3615387,
-  "minSupportedVersionCode": 191
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=197",
+  "sha256": "a7a0c65fe2cd1dda2b2a5fc6b1b7f9e75832979cffa6842e2de10c3cb092fdef",
+  "sizeBytes": 3616459,
+  "minSupportedVersionCode": 192
 }
