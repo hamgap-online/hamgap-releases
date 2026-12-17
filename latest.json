@@ -1,9 +1,9 @@
 {
-  "versionCode": 195,
-  "versionName": "2.7.176",
-  "notes": "لوگو و آیکن هم‌گپ نو شد؛ در صفحه‌ی اصلی گوشی، اعلان‌ها و صفحه‌ی ورود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=195",
-  "sha256": "073030c28ea3f0a0b1d88295dce1d0b681649a3da0bb7d4da30c375f90d23c67",
-  "sizeBytes": 3732907,
-  "minSupportedVersionCode": 190
+  "versionCode": 196,
+  "versionName": "2.7.177",
+  "notes": "لوگوی صفحه‌ی ورود با شماره‌ی موبایل، بدون زمینه و روی پس‌زمینه‌ی خود صفحه نمایش داده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=196",
+  "sha256": "7e9b01ac8cdff9c1ffaf68a490e78a1c73aec8e12d93f7c4a738b49ffcf13aa6",
+  "sizeBytes": 3615387,
+  "minSupportedVersionCode": 191
 }
