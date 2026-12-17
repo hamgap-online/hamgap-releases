@@ -1,9 +1,9 @@
 {
-  "versionCode": 193,
-  "versionName": "2.7.174",
-  "notes": "منوی سه‌نقطه‌ی گفت‌وگو فعال شد: بی‌صدا، جستجو، تغییر پس‌زمینه، پاک کردن تاریخچه و حذف گفتگو.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=193",
-  "sha256": "bd91c4b965ae349f1a6647ab17bf630206134d5c37834c67e6990b0b79b7dd40",
-  "sizeBytes": 3380135,
-  "minSupportedVersionCode": 188
+  "versionCode": 194,
+  "versionName": "2.7.175",
+  "notes": "لوگو و آیکن هم‌گپ نو شد؛ در صفحه‌ی اصلی گوشی، اعلان‌ها و صفحه‌ی ورود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=194",
+  "sha256": "8740a66c2053c1398232b8f29a04a9670c4a6e52753207920a6bb04dc98c2e5e",
+  "sizeBytes": 3772507,
+  "minSupportedVersionCode": 189
 }
