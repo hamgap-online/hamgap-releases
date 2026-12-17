@@ -1,9 +1,9 @@
 {
-  "versionCode": 183,
-  "versionName": "2.7.164",
-  "notes": "پروفایل گروه و کانال شبیه تلگرام شد: عکس بزرگ، نام و تیک آبی وسط، تعداد اعضا و آنلاین‌ها.\nسه دکمه‌ی پیام، افزودن اعضا و ترک کردن زیر پروفایل نشسته‌اند.\nتوضیحات و لینک دعوت هم دو کارت جدا شدند و لینک با یک ضربه کپی می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=183",
-  "sha256": "b77fee0e630e820c0e19ea1ef7cd33b260fe166337be477fce267e88451c4f78",
+  "versionCode": 184,
+  "versionName": "2.7.165",
+  "notes": "در جست‌وجو و صفحه‌ی عضویت، عکس و تیک آبی گروه و کانال دیده می‌شود.\nلینک عضویت هم حالا h.me است و دیگر t.me نمی‌بینی.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=184",
+  "sha256": "4efed85420767a07c1e414d016758dc1410cb2ae39910062aead6406794c5d28",
   "sizeBytes": 3450855,
-  "minSupportedVersionCode": 178
+  "minSupportedVersionCode": 179
 }
