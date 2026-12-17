@@ -1,9 +1,9 @@
 {
-  "versionCode": 178,
-  "versionName": "2.7.159",
+  "versionCode": 179,
+  "versionName": "2.7.160",
   "notes": "لینک گروه و کانال کوتاه شد: h.me/نام، مثل تلگرام و واتساپ.\nبا کلیک روی لینک، هم‌گپ باز می‌شود و همان گروه یا کانال را نشان می‌دهد.\nتیک آبی گروه و کانال در فهرست گفت‌وگوها هم دیده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=178",
-  "sha256": "003095a1b8ca9ef9e224d34237105d8e0ac602e95a8d47f7fc9c450134e8de13",
-  "sizeBytes": 3450539,
-  "minSupportedVersionCode": 173
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=179",
+  "sha256": "736020b918b91ede9202edf3259a25f751d5ad9f3057a8e859887e0897b6ec53",
+  "sizeBytes": 3450627,
+  "minSupportedVersionCode": 174
 }
