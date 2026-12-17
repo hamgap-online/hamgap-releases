@@ -1,9 +1,9 @@
 {
-  "versionCode": 181,
-  "versionName": "2.7.162",
-  "notes": "با حذف گروه یا کانال، لینک و نام کاربری‌اش آزاد می‌شود.\nپس از حذف می‌توانی کانال تازه با همان نام بسازی.\nتیک آبی گروه و کانال در فهرست گفت‌وگوها هم دیده می‌شود.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=181",
-  "sha256": "52eccb8688875b91f2df7f80031bbedd188557fb8c9137cc93b06f6b58946cae",
+  "versionCode": 182,
+  "versionName": "2.7.163",
+  "notes": "هر حساب تازه از اول عضو گروه و کانال پیش‌فرض هم‌گپ است.\nبا حذف گروه یا کانال، لینک و نام کاربری‌اش آزاد می‌شود.\nتیک آبی گروه و کانال در فهرست گفت‌وگوها هم دیده می‌شود.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=182",
+  "sha256": "c230092c2c5ce8d3c33ca56ba48e7389876320ccc4e3222c6e4f1d8105d04a52",
   "sizeBytes": 3450627,
-  "minSupportedVersionCode": 176
+  "minSupportedVersionCode": 177
 }
