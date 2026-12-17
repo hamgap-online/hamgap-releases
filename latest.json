@@ -1,9 +1,9 @@
 {
-  "versionCode": 184,
-  "versionName": "2.7.165",
-  "notes": "در جست‌وجو و صفحه‌ی عضویت، عکس و تیک آبی گروه و کانال دیده می‌شود.\nلینک عضویت هم حالا h.me است و دیگر t.me نمی‌بینی.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=184",
-  "sha256": "4efed85420767a07c1e414d016758dc1410cb2ae39910062aead6406794c5d28",
-  "sizeBytes": 3450855,
-  "minSupportedVersionCode": 179
+  "versionCode": 185,
+  "versionName": "2.7.166",
+  "notes": "با نگه‌داشتن انگشت روی هر پیام، منوی گزینه‌ها باز می‌شود: کپی، ذخیره در گوشی، اشتراک‌گذاری و حذف.\nپیام خودت را می‌توانی برای هر دو طرف حذف کنی؛ پیام طرف مقابل فقط از گوشی خودت پاک می‌شود.\nعکس و ویدیو و ویس و فایل هم همین منو را دارند؛ اشتراک‌گذاری خود فایل را می‌فرستد.",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=185",
+  "sha256": "19d777cb4df14bdede540e91db80916748f06ae65e9cef2cc0b32ff374cb4b9c",
+  "sizeBytes": 3380135,
+  "minSupportedVersionCode": 180
 }
