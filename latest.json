@@ -1,9 +1,9 @@
 {
-  "versionCode": 188,
-  "versionName": "2.7.169",
+  "versionCode": 189,
+  "versionName": "2.7.170",
   "notes": "با نگه‌داشتن انگشت روی هر پیام، منوی گزینه‌ها باز می‌شود: کپی، ذخیره در گوشی، اشتراک‌گذاری و حذف.\nپیام خودت را می‌توانی برای هر دو طرف حذف کنی؛ پیام طرف مقابل فقط از گوشی خودت پاک می‌شود.\nعکس و ویدیو و ویس و فایل هم همین منو را دارند؛ اشتراک‌گذاری خود فایل را می‌فرستد.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=188",
-  "sha256": "85d9193bf6eee7fa333f0e6f8765e99351edcb103993edef6a594ffd21d3ee3e",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=189",
+  "sha256": "950dc958ad9dee7ea56f16d26b28d8af355ed5bb612eed33b08dc17d56a46e06",
   "sizeBytes": 3380135,
-  "minSupportedVersionCode": 183
+  "minSupportedVersionCode": 184
 }
