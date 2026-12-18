@@ -1,9 +1,9 @@
 {
-  "versionCode": 203,
-  "versionName": "2.7.184",
-  "notes": "بعد از وارد کردن شماره و زدن «بعدی»، کارت انتخاب نحوه‌ی تأیید شبیه نمونه شد: عنوان وسط‌چین، سه ردیف با رادیو و آیکون، و دکمه‌ی «ادامه».\n«تماس صوتی» جایش را به «دریافت از واتساپ» داد و از سه گزینه فقط واتساپ فعال و انتخاب‌شده است؛ «تماس بی‌پاسخ» و «دریافت پیامک» کم‌رنگ و غیرفعال‌اند.\nآیکون واتساپ با نشان رسمی واتساپ و هم‌اندازه و هم‌رنگ دو آیکون دیگر عوض شد.\nمتن صفحه‌ی ورود مثل سروش+ شد: توضیح وسط‌چین و «حریم خصوصی» و «قوانین هم‌گپ» آبی.",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=203",
-  "sha256": "4eb63ccf7159161eaf214768aab5595f0547c6a13277e581ffae6c4bc529c7fb",
-  "sizeBytes": 3636063,
-  "minSupportedVersionCode": 198
+  "versionCode": 205,
+  "versionName": "2.7.186",
+  "notes": "",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=205",
+  "sha256": "3629c6b7816d659e5708e3b07e3a8d80546826da53af98fe58916e901f6b0e45",
+  "sizeBytes": 3636243,
+  "minSupportedVersionCode": 200
 }
