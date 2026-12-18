@@ -1,0 +1,8 @@
+{
+  "versionCode": 41,
+  "versionName": "0.5.36",
+  "notes": "fix(groups): حذف گروه از پنل، لینک عمومی و لینک دعوت را هم آزاد می‌کند",
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/admin/hamgap-admin.apk?v=41",
+  "sha256": "d6b832683f7e692913e198a9c13f9013db5e3579884e1ef8150ead00268d83d5",
+  "sizeBytes": 2865287
+}
