@@ -1,9 +1,9 @@
 {
-  "versionCode": 215,
-  "versionName": "2.7.196",
+  "versionCode": 218,
+  "versionName": "2.7.199",
   "notes": "",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=215",
-  "sha256": "0ad8452d421a1a012fe604139408e014fdf33f36ad2d7358b7d57a6bba693bb3",
-  "sizeBytes": 3636243,
-  "minSupportedVersionCode": 210
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=218",
+  "sha256": "dba8317c4de312887870a4b5a06c0d4ae3881d675fc4bd7f15dccfcf12846a47",
+  "sizeBytes": 3652923,
+  "minSupportedVersionCode": 213
 }
