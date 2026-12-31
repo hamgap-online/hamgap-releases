@@ -1,9 +1,9 @@
 {
-  "versionCode": 236,
-  "versionName": "2.7.217",
+  "versionCode": 237,
+  "versionName": "2.7.218",
   "notes": "",
-  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=236",
-  "sha256": "b5af2db4533a2860e4f5f60e470cbb75f4aab34c578ed6e3f739910c681ca7a1",
-  "sizeBytes": 3501983,
-  "minSupportedVersionCode": 231
+  "apkUrl": "https://raw.githubusercontent.com/hamgap-online/hamgap-releases/main/hamgap.apk?v=237",
+  "sha256": "b6c76ce21e750e738075410f36969821c10cfccf3656c8d03e367be03aba1f04",
+  "sizeBytes": 3502183,
+  "minSupportedVersionCode": 232
 }
